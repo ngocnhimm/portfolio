@@ -410,6 +410,13 @@ html{scroll-padding-top:var(--nav-offset,104px)}
 .about-list time{font-weight:700;color:var(--accent)}
 .about-publication{margin-top:12px;padding-top:10px;border-top:1px solid var(--line)}
 @media(max-width:780px){.about-details-grid{grid-template-columns:1fr}.about-profile{grid-template-columns:1fr}}
+.agent-contribution{font-size:.85rem;color:var(--muted);margin-top:12px;padding-left:10px;border-left:2px solid var(--accent)}
+.agent-contribution strong{color:var(--ink)}
+.agent-workflow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:15px 0;padding:0!important;list-style:none;counter-reset:agent-step}
+.agent-workflow li{counter-increment:agent-step;display:flex;flex-direction:column;gap:4px;padding:13px;background:var(--electric-pastel);border:1px solid var(--line);border-radius:9px;color:var(--electric-ink);font-size:.84rem}
+.agent-workflow li::before{content:counter(agent-step,decimal-leading-zero);font-size:.75rem;color:var(--dashboard-accent);font-weight:750}
+.agent-workflow li span{color:var(--muted);font-size:.78rem}
+@media(max-width:640px){.agent-workflow{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -579,6 +586,11 @@ html{scroll-padding-top:var(--nav-offset,104px)}
         <div class="tags"><span>Scikit-learn</span><span>PyTorch</span><span>XGBoost</span></div>
       </article>
       <article class="card">
+        <h3>AI Agent và tự động hóa quy trình</h3>
+        <p>Xây dựng quy trình tự động thu thập tin tức quốc tế theo từ khóa phục vụ nghiên cứu và phân tích thị trường.</p>
+        <div class="tags"><span>n8n</span><span>AI Agent</span><span>Workflow Automation</span><span>News Collection</span></div>
+      </article>
+      <article class="card">
         <h3>Phân tích nghiệp vụ và dữ liệu</h3>
         <p>Thu thập yêu cầu, mô tả quy trình, chuẩn bị dữ liệu kiểm thử và ghi lại kết quả cho các bên liên quan.</p>
         <div class="tags"><span>Yêu cầu nghiệp vụ</span><span>Phối hợp với các bên liên quan</span><span>Kiểm thử giải pháp</span></div>
@@ -613,10 +625,11 @@ html{scroll-padding-top:var(--nav-offset,104px)}
 <article class="card project-card">
 <figure class="project-cover oil" aria-hidden="true"><span></span></figure>
 <div class="project-content">
-  <p class="label">Dự án nghiên cứu</p>
-  <h3>Dự báo giá xăng RON 95 theo dữ liệu Platts</h3>
+  <p class="label">Dự báo chuỗi thời gian · AI Agent</p>
+  <h3>Dự báo giá xăng RON 95 &amp; AI Agent thu thập tin tức dầu mỏ</h3>
   <p class="project-description">So sánh năm mô hình chuỗi thời gian và thử nghiệm dự báo trước 3, 5 và 7 ngày.</p>
-  <div class="tags"><span>Python</span><span>XGBoost</span><span>LightGBM</span></div>
+  <p class="agent-contribution"><strong>Đóng góp cá nhân:</strong> Xây dựng AI Agent bằng n8n để tự động tìm kiếm và thu thập bài báo liên quan đến ngành dầu mỏ từ các nguồn tin quốc tế theo từ khóa.</p>
+  <div class="tags"><span>Python</span><span>XGBoost</span><span>LightGBM</span><span>n8n</span><span>AI Agent</span></div>
   <p class="energy-result"><strong>MAPE 0,87%</strong> · XGBoost trên tập kiểm thử</p>
   <a class="project-detail-link" href="#chi-tiet-gia-dau">Xem chi tiết <span aria-hidden="true">↓</span></a>
 </div>
@@ -828,12 +841,13 @@ html{scroll-padding-top:var(--nav-offset,104px)}
   <section class="chart dashboard-project electricity-board" id="chi-tiet-gia-dau" aria-labelledby="oil-detail-title" tabindex="-1">
     <header class="electricity-heading">
       <p class="label">Dự án nghiên cứu</p>
-      <h3 id="oil-detail-title">Dự báo giá xăng RON 95 theo dữ liệu Platts</h3>
+      <h3 id="oil-detail-title">Dự báo giá xăng RON 95 &amp; AI Agent thu thập tin tức dầu mỏ</h3>
     </header>
     <section class="electricity-data project-intro" aria-labelledby="platts-overview-title">
       <h4 id="platts-overview-title">Tổng quan</h4>
       <p class="muted">Dự báo giá xăng RON 95 theo dữ liệu Platts để đánh giá sai số ở các kỳ hạn 3, 5 và 7 ngày.</p>
       <p class="muted">Đồ án so sánh năm mô hình trên tập kiểm thử. XGBoost đạt MAPE thấp nhất (0,87%) trong bảng so sánh và đạt MAPE 3,200% ở kỳ hạn 7 ngày.</p>
+      <p class="muted">Song song với mô hình dự báo, mình xây dựng AI Agent trên n8n để tự động thu thập tin tức liên quan đến thị trường dầu mỏ quốc tế theo từ khóa.</p>
     </section>
     <section class="electricity-data" aria-labelledby="platts-data-title">
       <h4 id="platts-data-title">Dữ liệu đầu vào</h4>
@@ -842,6 +856,17 @@ html{scroll-padding-top:var(--nav-offset,104px)}
         <div><dt>Dữ liệu bổ sung</dt><dd>Giá dầu Brent, WTI và chỉ số rủi ro địa chính trị.</dd></div>
         <div><dt>Đặc trưng</dt><dd>Biến trễ, thống kê trượt, chênh lệch giá và chỉ báo cú sốc địa chính trị.</dd></div>
       </dl>
+    </section>
+    <section class="electricity-data oil-agent" aria-labelledby="oil-agent-title">
+      <p class="label">Đóng góp cá nhân · AI ứng dụng</p>
+      <h4 id="oil-agent-title">AI Agent thu thập tin tức dầu mỏ toàn cầu</h4>
+      <p class="muted">Xây dựng quy trình tự động trên n8n để tìm kiếm, thu thập các bài báo liên quan đến thị trường dầu mỏ từ các nguồn truyền thông quốc tế dựa trên bộ từ khóa. Công cụ hỗ trợ theo dõi thông tin thị trường và giảm thao tác thu thập thủ công.</p>
+      <ol class="agent-workflow" aria-label="Quy trình thu thập tin tức khái quát">
+        <li><strong>Từ khóa đầu vào</strong><span>Các chủ đề liên quan đến ngành dầu mỏ</span></li>
+        <li><strong>n8n AI Agent</strong><span>Tự động tìm kiếm và thu thập tin tức</span></li>
+        <li><strong>Tin tức quốc tế</strong><span>Tập hợp các bài báo liên quan từ nhiều nguồn</span></li>
+      </ol>
+      <p class="note">Các chỉ số dự báo bên dưới đánh giá mô hình dự báo giá. AI Agent là một thành phần riêng; chưa có kết quả đánh giá tác động của Agent lên độ chính xác dự báo.</p>
     </section>
     <dl class="electricity-kpis">
       <div><dt>MAPE · XGBoost</dt><dd>0,87%</dd></div>
