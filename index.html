@@ -459,8 +459,8 @@ html{scroll-padding-top:var(--nav-offset,104px)}
     <div class="intro">
       <h1>Hi, I’m<br><span>Ngọc Hiền.</span></h1>
       <p class="role">Data Science &amp; <em>Applied AI</em></p>
-      <p class="sub">I am a Data Science student at HUTECH with hands-on experience in machine learning, time-series forecasting, and applied research.</p>
-      <p class="sub">I combine technical experimentation with business understanding, and aim to develop reliable AI solutions for real-world problems.</p>
+      <p class="sub">I am a Data Science student at HUTECH with hands-on experience in machine learning, time-series forecasting, n8n AI agents, and applied research.</p>
+      <p class="sub">I have co-authored published forecasting research and built an AI-powered news collection workflow. My goal is to develop reliable AI systems that solve practical problems.</p>
       <div class="buttons hero-actions">
         <a class="button" href="vi.html" hreflang="vi">Tiếng Việt</a>
         <a class="button primary" href="#du-an">View projects <span aria-hidden="true">→</span></a>
@@ -502,7 +502,7 @@ html{scroll-padding-top:var(--nav-offset,104px)}
         <h3>What I Bring to a Team</h3>
         <p>My background spans data preparation, model comparison, forecasting research, and business analysis. I value a clear problem definition before choosing a model.</p>
         <p>I pay attention to data quality, evaluation design, and the interpretation of model errors, so that results are meaningful for their intended use.</p>
-        <p>I want to build on this foundation by learning to develop, test, and deploy AI systems in practical settings.</p>
+        <p>My next goal is to move beyond model experiments toward end-to-end AI systems: integrating models with automated workflows, deploying them, and evaluating their reliability in real-world settings.</p>
       </div>
       <article class="about-panel about-education">
         <h3>Education</h3>
@@ -535,9 +535,8 @@ html{scroll-padding-top:var(--nav-offset,104px)}
         <p><strong>Head of the HUTECH AIoT Academic Club</strong></p>
         <p><time datetime="2024-12">Dec 2024</time> – <time datetime="2026-01">Jan 2026</time></p>
         <ul class="about-list">
-              <li>Collaborated with more than 100 industry experts and technology communities.</li>
+              <li>Coordinated outreach and collaboration with more than 100 industry experts and technology communities.</li>
               <li>Planned events, engaged participants, and coordinated logistics.</li>
-              <li>Coordinated communications outreach to more than 100 industry speakers and communities.</li>
         </ul>
       </article>
       <article class="about-panel">
@@ -601,8 +600,8 @@ html{scroll-padding-top:var(--nav-offset,104px)}
         <p>Analyze trends and seasonality and evaluate forecast errors.</p>
         <div class="tags"><span>SARIMA</span><span>SARIMAX</span><span>Prophet</span><span>MAE</span><span>RMSE</span><span>MAPE</span></div>
       </article>
-<article class="card"><h3>AI Agents &amp; Workflow Automation</h3><p>Build automated keyword-based news collection workflows for practical research tasks.</p><div class="tags"><span>n8n</span><span>AI Agent</span><span>News Collection</span><span>Workflow Automation</span></div></article>
-<article class="card"><h3>Computer Vision &amp; Remote Sensing</h3><p>Currently investigating semantic segmentation and building an annotation workflow for airport imagery.</p><div class="tags"><span>QGIS</span><span>Image Annotation</span><span>Semantic Segmentation (in progress)</span></div></article>
+<article class="card"><h3>AI Agents &amp; Workflow Automation</h3><p>Built an n8n agent for automated international oil-industry news collection using topic-specific keywords. <a href="#oil-agent-title">See the workflow</a>.</p><div class="tags"><span>n8n</span><span>AI Agent</span><span>News Collection</span><span>Workflow Automation</span></div></article>
+<article class="card"><h3>Computer Vision &amp; Remote Sensing</h3><p>Currently investigating semantic segmentation and preparing airport imagery annotations in QGIS. <a href="#airport-project">See current research project</a>.</p><div class="tags"><span>QGIS</span><span>Image Annotation</span><span>Semantic Segmentation (in progress)</span></div></article>
 <article class="card">
         <h3>Data Analysis and Statistics</h3>
         <p>Investigate gaps, validate data, and communicate findings through dashboards.</p>
@@ -632,15 +631,6 @@ html{scroll-padding-top:var(--nav-offset,104px)}
   </header>
 <div class="grid">
 <article class="card project-card">
-<figure class="project-cover energy" aria-hidden="true"><span></span></figure>
-<div class="project-content"><p class="label">Energy Forecasting</p><h3>Short-Term Electricity Load Forecasting in Southern Vietnam</h3><p class="project-description">Forecast daily electricity demand across 21 southern provinces and cities using lag and calendar patterns.</p><dl class="project-facts"><div><dt>Method</dt><dd>SARIMA, SARIMAX, Prophet; chronological data and calendar covariates.</dd></div><div><dt>Role</dt><dd>Research team member and co-author of the related ICTA paper.</dd></div></dl><div class="tags"><span>SARIMAX</span><span>Prophet</span><span>Time Series</span><span>Data Quality</span></div><p class="energy-result"><strong>2.26% MAPE</strong> · SARIMAX</p><a class="project-detail-link" href="#ket-qua-phu-tai-dien">View dashboard <span aria-hidden="true">↓</span></a></div>
-</article>
-<article class="card project-card">
-<figure class="project-cover customers" aria-hidden="true"><span></span></figure>
-<div class="project-content"><p class="label">Customer Analytics</p><h3>Customer Segmentation and Demand Analysis</h3><p class="project-description">Identify customer segments and forecast daily demand to support inventory planning.</p><dl class="project-facts"><div><dt>Data &amp; method</dt><dd>Olist e-commerce transactions; graph-based clustering and XGBoost.</dd></div><div><dt>My contribution</dt><dd>Led the four-person team analyzing purchasing behavior and demand patterns.</dd></div></dl><div class="tags"><span>Python</span><span>SQL</span><span>Power BI</span><span>Data Communication</span></div><p class="energy-result"><strong>R² 0.505</strong> · highest among three clusters; <strong>MAE 6.55</strong> · lowest, in another cluster</p>
-<a class="project-detail-link" href="#ket-qua-winliers">View dashboard <span aria-hidden="true">↓</span></a></div>
-</article>
-<article class="card project-card">
 <figure class="project-cover oil" aria-hidden="true"><span></span></figure>
 <div class="project-content">
   <p class="label">Time Series Forecasting · AI Agent Automation</p>
@@ -648,9 +638,19 @@ html{scroll-padding-top:var(--nav-offset,104px)}
   <p class="project-description">Predict daily gasoline prices using Platts data and compare 3-, 5-, and 7-day forecast horizons.</p><dl class="project-facts"><div><dt>Data &amp; features</dt><dd>RON 95, Brent, WTI, geopolitical risk; lagged and rolling features.</dd></div><div><dt>Method</dt><dd>Compared XGBoost, LightGBM, Random Forest, LSTM, SARIMAX.</dd></div><div><dt>My contribution · AI Agent</dt><dd>Built an AI Agent workflow in n8n to automatically collect international oil-industry news articles using relevant keywords.</dd></div></dl>
   <div class="tags"><span>Python</span><span>XGBoost</span><span>LightGBM</span><span>LSTM</span><span>n8n</span><span>AI Agent</span></div>
   <p class="energy-result"><strong>0.87% MAPE</strong> · XGBoost on the test set</p>
-  <a class="project-detail-link" href="#chi-tiet-gia-dau">View dashboard <span aria-hidden="true">↓</span></a>
+  <a class="project-detail-link" href="#chi-tiet-gia-dau">View AI workflow &amp; results <span aria-hidden="true">↓</span></a>
 </div>
 </article>
+<article class="card project-card">
+<figure class="project-cover energy" aria-hidden="true"><span></span></figure>
+<div class="project-content"><p class="label">Energy Forecasting</p><h3>Short-Term Electricity Load Forecasting in Southern Vietnam</h3><p class="project-description">Forecast daily electricity demand across 21 southern provinces and cities using lag and calendar patterns.</p><dl class="project-facts"><div><dt>Method</dt><dd>SARIMA, SARIMAX, Prophet; chronological data and calendar covariates.</dd></div><div><dt>Role</dt><dd>Research team member and co-author of the related ICTA paper.</dd></div></dl><div class="tags"><span>SARIMAX</span><span>Prophet</span><span>Time Series</span><span>Data Quality</span></div><p class="energy-result"><strong>2.26% MAPE</strong> · SARIMAX</p><a href="#research">Read related publication</a><a class="project-detail-link" href="#ket-qua-phu-tai-dien">View dashboard <span aria-hidden="true">↓</span></a></div>
+</article>
+<article class="card project-card">
+<figure class="project-cover customers" aria-hidden="true"><span></span></figure>
+<div class="project-content"><p class="label">Customer Analytics</p><h3>Customer Segmentation and Demand Analysis</h3><p class="project-description">Identify customer segments and forecast daily demand to support inventory planning.</p><dl class="project-facts"><div><dt>Data &amp; method</dt><dd>Olist e-commerce transactions; graph-based clustering and XGBoost.</dd></div><div><dt>My contribution</dt><dd>Led the four-person team analyzing purchasing behavior and demand patterns.</dd></div></dl><div class="tags"><span>Python</span><span>SQL</span><span>Power BI</span><span>Data Communication</span></div><p class="energy-result"><strong>R² 0.505</strong> · highest among three clusters; <strong>MAE 6.55</strong> · lowest, in another cluster</p>
+<a class="project-detail-link" href="#ket-qua-winliers">View dashboard <span aria-hidden="true">↓</span></a></div>
+</article>
+
 
 <article class="card project-card" id="airport-project">
 <figure class="project-cover airport" aria-hidden="true"><span></span></figure>
@@ -666,7 +666,7 @@ html{scroll-padding-top:var(--nav-offset,104px)}
 <section class="card ai-workflow" aria-labelledby="ai-workflow-title">
 <h3 id="ai-workflow-title">My approach to developing AI solutions</h3>
 <ol class="ai-steps"><li>Define the problem</li><li>Collect &amp; validate data</li><li>Prepare features or labels</li><li>Train &amp; compare models</li><li>Evaluate &amp; interpret results</li></ol>
-<p class="note">Next learning goal: packaging, deploying, and monitoring models in real-world applications.</p>
+<p class="note">Next learning goals: integrating AI agents with analytical pipelines, deploying models, and monitoring their performance in real-world applications.</p>
 </section>
 </div></section>
 <section class="dashboard" id="dashboard" aria-labelledby="dashboard-title"><div class="wrap">
@@ -893,13 +893,13 @@ html{scroll-padding-top:var(--nav-offset,104px)}
     <section class="electricity-data oil-agent" aria-labelledby="oil-agent-title">
       <p class="label">My contribution · Applied AI</p>
       <h4 id="oil-agent-title">Global Oil News Collection Agent</h4>
-      <p class="muted">I built an automated n8n workflow to gather international news articles relevant to the oil industry using topic-specific search keywords. The agent helps monitor external events and reduce manual news collection.</p>
+      <p class="muted">To support oil-market research, I built an automated n8n workflow that collects articles relevant to the oil industry from international news sources using topic-specific keywords. My contribution was developing the news collection workflow to reduce manual search effort and support monitoring of external market events.</p>
       <ol class="agent-workflow" aria-label="Conceptual workflow">
         <li><strong>Keyword input</strong><span>Oil-industry-related search terms</span></li>
         <li><strong>n8n AI Agent</strong><span>Automated search and collection workflow</span></li>
         <li><strong>News collection</strong><span>Relevant articles from international sources</span></li>
       </ol>
-      <p class="note">The forecasting metrics below evaluate the price prediction models. The news collection agent is a distinct component; its effect on forecast accuracy is not reported here.</p>
+      <p class="note">The diagram illustrates the workflow conceptually. The forecasting metrics below evaluate the price prediction models, not the agent. Evaluating news relevance and the potential value of news-derived features for forecasting are possible next steps.</p>
     </section>
     <dl class="electricity-kpis">
       <div><dt>MAPE · XGBoost</dt><dd>0.87%</dd></div>
